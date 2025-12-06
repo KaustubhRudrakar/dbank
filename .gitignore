@@ -1,15 +1,51 @@
-# Various IDEs and Editors
+# ------------------------
+# Node.js / NPM
+# ------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite build output
+dist/
+.cache/
+
+# ------------------------
+# ICP / DFX
+# ------------------------
+dfx.json.lock
+.canister_ids
+.did.js
+.did.d.ts
+
+# Motoko / IC build artifacts
+.mops/
+.moc/
+.vessel/
+.mo-*
+
+# ------------------------
+# OS / Environment files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# Editor / IDE
+# ------------------------
 .vscode/
 .idea/
-**/*~
+*.swp
+*.swo
 
-# Mac OSX temporary files
-.DS_Store
-**/.DS_Store
-
-# dfx temporary files
-.dfx/
-
-# frontend code
-node_modules/
-dist/
+# ------------------------
+# Environment variables
+# ------------------------
+.env
+.env.*
